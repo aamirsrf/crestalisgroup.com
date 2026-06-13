@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "outputDirectory": "dist",
+  "installCommand": "bun install",
+  "buildCommand": "bunx @tailwindcss/cli -i ./styles.css -o ./dist.css --minify && bun build ./index.html --outdir ./dist --minify && cp ./dist.css ./dist/dist.css && cp ./logo.png ./dist/logo.png"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "crestalisgroup-com",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "bun --hot server.ts",
+    "build:css": "bunx @tailwindcss/cli -i ./styles.css -o ./dist.css --minify",
+    "build": "bun run build:css && bun build ./index.html --outdir ./dist --minify && cp ./dist.css ./dist/dist.css && cp ./logo.png ./dist/logo.png"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "lucide-react": "^0.511.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.8",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.5",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3"
+  }
+}
